@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="de" class="elegant">
+<head>
+<meta charset="utf-8">
+<title>Maite und Christof werden 100</title>
+<meta name="claude:search" content="Einladungsseite zu einem gemeinsamen 50. Geburtstag eines Paares, zusammen 100 Jahre. Gäste sagen zu oder ab, spielen mit einer Perlenkette, pusten 100 Kerzen aus und sehen Fotos. Petrol, Apricot und Terrakotta, auf Deutsch und Spanisch. Auch: Geburtstagseinladung, RSVP, Zusage-Formular.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="description" content="Maite und Christof werden beide 50. Zusammen macht das 100, und das wird gefeiert.">
+<meta name="theme-color" content="#17394a">
+<link rel="preload" href="fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="marke" href="#start">M + C</a>
+  <nav>
+    <a href="#feier" data-i="n1">Die Feier</a>
+    <a href="#fotos" data-i="n2">Fotos</a>
+    <a href="#kerzen" data-i="n3">Kerzen</a>
+  </nav>
+  <button id="sprache" type="button" lang="es" aria-label="Cambiar a español">Español</button>
+  <a class="nav-cta" href="#dabei" data-i="n4">Zusagen</a>
+</header>
+
+<main>
+<section class="start" id="start">
+  <div class="start-text">
+    <h1 data-i="h1">Wir werden 100.</h1>
+    <p data-i="h2">Maite wird 50. Christof wird 50. Zusammen ist das ein ganzes Jahrhundert, und das feiern wir mit euch.</p>
+    <div class="reihe">
+      <a class="knopf gelb" href="#dabei" data-i="h3">Seid ihr dabei?</a>
+      <a class="knopf linie" href="#feier" data-i="h4">Wann und wo</a>
+    </div>
+  </div>
+  <img class="start-bild" id="start-bild" src="img/fluss.jpg" width="1400" height="1050" style="object-position:55% 40%" alt="Maite und Christof auf einer Brücke im Abendlicht">
+</section>
+
+<section class="kette" id="kette">
+  <canvas id="perlen" role="img" aria-label="Bunte Kette aus 100 Perlen, die sich ziehen und schwingen lässt"></canvas>
+  <div class="kette-text">
+    <h2 data-i="k1">Hundert Perlen, hundert Jahre</h2>
+    <p data-i="k2">50 von ihr, 50 von ihm. Zieh ruhig mal dran, die hält das aus.</p>
+    <p id="perlenzahl" aria-live="polite"></p>
+  </div>
+  <figure>
+    <img src="img/kette.jpg" width="870" height="520" loading="lazy" alt="Maite trägt die bunte Perlenkette, daneben Christof im grünen T-Shirt">
+    <figcaption data-i="k3">Das Original, am Hals der Besitzerin</figcaption>
+  </figure>
+</section>
+
+<section class="feier" id="feier">
+  <div class="feier-box">
+  <h2 data-i="f1">Die Feier</h2>
+  <dl>
+    <div><dt data-i="f2">Wann</dt><dd id="f-wann"></dd></div>
+    <div><dt data-i="f3">Wo</dt><dd id="f-wo"></dd></div>
+    <div><dt data-i="f4">Bescheid geben</dt><dd id="f-bis"></dd></div>
+  </dl>
+  </div>
+</section>
+
+<section class="woher">
+  <img id="woher-bild" src="img/meer.jpg" width="1000" height="973" loading="lazy" alt="Die beiden sitzen Arm in Arm auf einer Mauer am Meer">
+  <div>
+    <h2 data-i="w1">1.220 Kilometer lagen dazwischen</h2>
+    <p data-i="w2">So weit ist es Luftlinie von Espinosa de los Monteros im Norden Spaniens bis nach Offenbach am Main. Aus dem einen Ort kommt Maite, aus dem anderen Christof.</p>
+    <p data-i="w3">Gefunden haben sie sich trotzdem. Heute wohnen sie in Düsseldorf, zusammen mit Mateo, Anton und Teresa.</p>
+  </div>
+</section>
+
+<section class="fotos" id="fotos" aria-labelledby="fotos-h">
+  <div class="fotos-kopf">
+    <h2 id="fotos-h" data-i="g1">Die ersten 100 Jahre in Bildern</h2>
+    <div class="reihe">
+      <button class="pfeil" id="zurueck" type="button" aria-label="Zurück"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="pfeil" id="weiter" type="button" aria-label="Weiter"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <div class="streifen" id="streifen" tabindex="0">
+    <figure><img src="img/strand.jpg" width="720" height="505" alt="Christof trägt Maite lachend über den Strand"><figcaption data-i="g2">Er trägt sie auf Händen. Mindestens für dieses Foto.</figcaption></figure>
+    <figure><img src="img/garten.jpg" width="1200" height="752" loading="lazy" alt="Die beiden halten sich am Gartentisch an der Hand"><figcaption data-i="g3">Teller leer, Laune gut</figcaption></figure>
+    <figure><img src="img/sofa.jpg" width="1100" height="730" loading="lazy" alt="Die beiden schauen sich auf dem Sofa an"><figcaption data-i="g4">Die Kette war auch hier dabei</figcaption></figure>
+    <figure><img src="img/rad.jpg" width="1200" height="1037" loading="lazy" alt="Die beiden mit Fahrradhelmen und Sonnenbrillen"><figcaption data-i="g5">Kurze Pause. Sehr kurze Pause.</figcaption></figure>
+    <figure><img src="img/berlin.jpg" width="1200" height="900" loading="lazy" alt="Die beiden mit Mützen vor dem Berliner Dom"><figcaption data-i="g6">Berlin, Mützenwetter</figcaption></figure>
+    <figure><img src="img/schnee.jpg" width="1200" height="900" loading="lazy" alt="Die beiden im Schnee vor einem Sonnenuntergang"><figcaption data-i="g7">Kalt, aber gutes Licht</figcaption></figure>
+    <figure><img src="img/fluss.jpg" width="1400" height="1050" loading="lazy" alt="Die beiden auf einer Brücke über einem Fluss im Abendlicht"><figcaption data-i="g8">Und so sehen 100 Jahre heute aus</figcaption></figure>
+  </div>
+</section>
+
+<section class="wecken">
+  <button id="weckbild" type="button" aria-label="Christof anstupsen">
+    <img id="schlaf" src="img/schlaf.jpg" width="1200" height="900" loading="lazy" alt="Christof schläft mit offenem Mund am Tisch, Maite macht ein Selfie">
+    <img id="wach" src="img/wach.jpg" width="1200" height="900" loading="lazy" alt="Christof hellwach im Spanien-Trikot, daneben Maite" hidden>
+  </button>
+  <div>
+    <h2 id="weck-h" data-i="s1">Christof schläft noch</h2>
+    <p id="weck-p" aria-live="polite" data-i="s2">So wird das nichts mit der Party. Weck ihn bitte.</p>
+    <button class="knopf blau" id="wecken" type="button" data-i="s3">Anstupsen</button>
+  </div>
+</section>
+
+<section class="kerzen" id="kerzen">
+  <div class="kerzen-kopf">
+    <div>
+      <h2 data-i="c1">Eine Kerze haben sie schon. Fehlen 99.</h2>
+      <p data-i="c2">Hier sind alle 100. Zum Auspusten mit dem Finger oder der Maus drüberwischen.</p>
+      <p class="stand"><strong id="brennt">100</strong> <span id="brennt-t" data-i="c3">brennen noch</span></p>
+      <button class="knopf gelb" id="anzuenden" type="button" data-i="c4">Wieder anzünden</button>
+    </div>
+    <img src="img/kerze.jpg" width="1100" height="943" loading="lazy" alt="Die beiden bei Kerzenlicht">
+  </div>
+  <canvas id="torte" role="img" aria-label="Torte mit 100 Kerzen zum Auspusten"></canvas>
+</section>
+
+<section class="dabei" id="dabei">
+  <div class="frage" id="frage">
+    <h2 data-i="r1">Kommt ihr?</h2>
+    <p id="frage-p" aria-live="polite" data-i="r2">Ganz ehrlich antworten. Beide Knöpfe funktionieren völlig normal.</p>
+    <div class="arena" id="arena">
+      <button id="ja" type="button" data-i="r3">Ja, klar</button>
+      <button id="nein" type="button" data-i="r4">Nein</button>
+    </div>
+    <p class="teil" data-i="r5">Kommt nur ein Teil der Familie? Drückt auf Ja, danach tragt ihr jede Person einzeln ein.</p>
+  </div>
+
+  <form id="formular" hidden novalidate>
+    <h2 id="form-h" tabindex="-1"></h2>
+    <p id="form-p"></p>
+
+    <fieldset class="leute-feld">
+      <legend data-i="a1">Wer gehört alles zu euch?</legend>
+      <p data-i="a3">Tragt jede Person einzeln ein. Bei jeder könnt ihr sagen, ob sie kommt.</p>
+      <div id="leute"></div>
+      <button class="knopf linie" id="dazu" type="button" data-i="a4">Noch eine Person</button>
+      <p class="spruch" id="leute-s" aria-live="polite"></p>
+      <p class="fehler" id="name-f" hidden data-i="a2">Da fehlt noch ein Name. Sonst wissen die beiden nicht, wer gemeint ist.</p>
+    </fieldset>
+
+    <div class="nur-ja">
+      <label for="essen" data-i="a5">Gibt es etwas, das ihr nicht esst?</label>
+      <input id="essen" name="essen" maxlength="200" placeholder="z. B. zwei von uns vegetarisch" data-ph="a5p">
+
+      <fieldset>
+        <legend data-i="a6">Die wichtigste Frage: Tortilla oder Grüne Soße?</legend>
+        <div class="wahl">
+          <label><input type="radio" name="team" value="Tortilla"><span data-i="a7">Tortilla</span></label>
+          <label><input type="radio" name="team" value="Grüne Soße"><span data-i="a8">Grüne Soße</span></label>
+          <label><input type="radio" name="team" value="Beides"><span data-i="a9">Beides, gern doppelt</span></label>
+        </div>
+        <p class="spruch" id="team-s" aria-live="polite"></p>
+      </fieldset>
+
+      <label for="freude"><span data-i="b1">Wie sehr freut ihr euch?</span> <b id="freude-z">50 %</b></label>
+      <input id="freude" type="range" min="0" max="100" value="50">
+      <p class="spruch" id="freude-s" aria-live="polite"></p>
+
+      <label for="lied" data-i="b2">Bei welchem Lied tanzt ihr sicher?</label>
+      <input id="lied" name="lied" maxlength="120">
+    </div>
+
+    <label for="text" id="text-l"></label>
+    <textarea id="text" name="text" rows="3" maxlength="600"></textarea>
+    <button class="knopf linie nur-nein" id="wuerfel" type="button" data-i="b3">Ausrede würfeln</button>
+
+    <input id="web" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="reihe senden">
+      <button class="knopf gelb" id="senden" type="submit" data-i="b4">Abschicken</button>
+      <button class="knopf linie" id="doch" type="button" data-i="b5">Anders überlegt</button>
+    </div>
+    <p class="fehler" id="sende-f" role="alert" hidden></p>
+    <details>
+      <summary data-i="b6">Was passiert mit den Angaben?</summary>
+      <p data-i="b7">Sie landen in einer privaten Google-Tabelle von Maite und Christof und werden nur zur Planung der Feier benutzt. Wenn ihr etwas ändern oder löschen möchtet, sagt den beiden einfach Bescheid.</p>
+    </details>
+  </form>
+
+  <div class="danke" id="danke" hidden>
+    <h2 id="danke-h" tabindex="-1"></h2>
+    <p id="danke-p"></p>
+    <p id="test" hidden data-i="d9">Testmodus: Die Tabelle ist noch nicht verbunden, diese Antwort wurde nirgends gespeichert.</p>
+    <button class="knopf linie" id="nochmal" type="button" data-i="d8">Noch eine Familie eintragen</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="fuss-gross" data-i="z1">Bis bald. ¡Hasta pronto!</p>
+  <p><a href="https://nexuzo.de" rel="noopener">Website von Nexuzo</a></p>
+</footer>
+
+<canvas id="regen" aria-hidden="true"></canvas>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
